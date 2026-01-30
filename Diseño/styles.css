@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header */
+.top-bar {
+    background: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo .red {
+    color: #d32f2f;   /* rojo */
+}
+
+.logo .yellow {
+    color: #fbc02d;   /* amarillo */
+}
+
+.logo .blue {
+    color: #1976d2;   /* azul */
+}
+
+
+.user-actions a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #007faa;
+}
+
+.btn-outline {
+    border: 1px solid #007faa;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/* la busqueda */
+.search-hero {
+    background: #f5f8fb;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.search-hero h1 {
+    margin-bottom: 10px;
+}
+
+.search-form {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-form input,
+.search-form button {
+    padding: 12px;
+    font-size: 14px;
+}
+
+.search-form button {
+    background: #007faa;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* seccion de la info */
+.info-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.info-card {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* es de los resultados*/
+.results-container {
+    padding: 30px;
+}
+
+.result-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.flight-info span {
+    display: block;
+    color: #555;
+    font-size: 14px;
+}
+
+.flight-price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #007faa;
+    color: white;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #f5f8fb;
+    margin-top: 40px;
+}
+
+/* Tarjeta que funciona como enlace */
+.link-card {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.link-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.flight-info span {
+    display: block;
+    font-size: 14px;
+    color: #444;
+    margin-top: 3px;
+}
+
+.results-container h2 {
+    margin-bottom: 5px;
+}
+
+.results-container p {
+    margin-bottom: 20px;
+    color: #555;
+}

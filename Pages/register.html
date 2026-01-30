@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro | FlyVago</title>
+    <link rel="stylesheet" href="../Diseño/login_register.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+        <h2>Crear cuenta</h2>
+        <p>Regístrate para reservar vuelos</p>
+
+    <div class="auth-logo">
+        <span class="red">Aero</span><span class="yellow">Ta</span><span class="blue">Ta</span>
+        </div>
+
+        <form action="../config/auth.php" method="POST">
+            <input type="hidden" name="action" value="register">
+
+            <input type="text" name="name" placeholder="Nombre completo" required>
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="password" name="password" placeholder="Contraseña" required>
+
+            <button type="submit" class="btn-primary">Registrarse</button>
+        </form>
+
+        <p class="auth-link">
+            ¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* ===== AUTH PREMIUM ===== */
+
+.auth-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f8fb, #e8eef5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    background: white;
+    padding: 40px 35px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+/* Logo */
+.auth-logo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.auth-logo .red {
+    color: #d32f2f;
+}
+
+.auth-logo .yellow {
+    color: #fbc02d;
+}
+
+.auth-logo .blue {
+    color: #1976d2;
+}
+
+.auth-card h2 {
+    margin-bottom: 6px;
+}
+
+.auth-card p {
+    color: #555;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Inputs */
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.auth-card input:focus {
+    outline: none;
+    border-color: #1976d2;
+}
+
+/* Botón */
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background: #1976d2;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.auth-card button:hover {
+    background: #125ea5;
+}
+
+/* Links */
+.auth-link {
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-logo {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Colores del logo */
+.auth-logo .red {
+    color: #e53935;
+}
+
+.auth-logo .yellow {
+    color: #fbc02d;
+}
+
+.auth-logo .blue {
+    color: #1e88e5;
+}
+
+.auth-logo::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #1e88e5;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}

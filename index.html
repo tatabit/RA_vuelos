@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>FlyVago | Compara vuelos</title>
+    <link rel="stylesheet" href="Diseño/styles.css">
+</head>
+<body>
+
+<!-- el header superior -->
+<header class="top-bar">
+    <!-- logo -->
+<div class="logo">
+    <span class="red">Aero</span><span class="yellow">Ta</span><span class="blue">Ta</span>
+</div>
+
+
+    <!-- Opciones de usuario -->
+    <div class="user-actions">
+        <a href="../Pages/login.html">Iniciar sesión</a>
+        <a href="register.html" class="btn-outline">Registrarse</a>
+    </div>
+</header>
+
+<section class="search-hero">
+
+    <!-- Subtítulo -->
+    <p>Busca entre múltiples opciones en un solo lugar</p>
+
+    <!-- Formulario de búsqueda (sin login) -->
+    <form class="search-form" action="Pages/login.html" method="GET">
+
+        <!-- Origen -->
+        <input type="text" name="origen" placeholder="Origen" required>
+
+        <!-- Destino -->
+        <input type="text" name="destino" placeholder="Destino" required>
+
+        <!-- Fecha -->
+        <input type="date" name="fecha" required>
+
+        <!-- Botón de búsqueda -->
+        <button type="submit">Buscar</button>
+    </form>
+</section>
+
+<!-- info -->
+<section class="info-section">
+    <a href="Pages/tarifas.html" class="info-card link-card">
+        Tarifas familiares
+    </a>
+    <div class="info-card">
+        Encuentra la mejor oferta
+    </div>
+    <div class="info-card">
+        Reserva de forma segura
+    </div>
+</section>
+
+<!-- footer -->
+<footer class="footer">
+    <p>© 2026 FlyVago – Comparador de vuelos</p>
+</footer>
+
+</body>
+</html>
